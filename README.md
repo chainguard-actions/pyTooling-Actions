@@ -24,8 +24,9 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v9.3.0 | [`v9.3.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.0) | — | — |
 | v9.3.1 | [`v9.3.1`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.1) | — | — |
 | v9.3.2 | [`v9.3.2`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.2) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.2/with-post-step/HARDENING.md) |
-| v9.3.3 | [`v9.3.3`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.3) | [`5c6a1ae`](https://github.com/pyTooling/Actions/commit/5c6a1aec0bb5a0243ad0c6f98a8e1258c019e679) | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.3/with-post-step/HARDENING.md) |
+| v9.3.3 | [`v9.3.3`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.3) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.3/with-post-step/HARDENING.md) |
 | v9.4.0 | [`v9.4.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.4.0) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.4.0/with-post-step/HARDENING.md) |
+| v9.4.1 | [`v9.4.1`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.4.1) | [`ee3dee5`](https://github.com/pyTooling/Actions/commit/ee3dee5b6bf7866370cc452b54353c6734e677fe) | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.4.1/with-post-step/HARDENING.md) |
 
 ## Privacy
 
