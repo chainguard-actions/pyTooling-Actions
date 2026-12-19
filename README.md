@@ -23,11 +23,11 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | v9.2.1 | [`v9.2.1`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.2.1) | — | — |
 | v9.3.0 | [`v9.3.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.0) | — | — |
 | v9.3.1 | [`v9.3.1`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.1) | — | — |
-| v9.3.2 | [`v9.3.2`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.2) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.2/with-post-step/HARDENING.md) |
+| v9.3.2 | [`v9.3.2`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.2) | [`947313f`](https://github.com/pyTooling/Actions/commit/947313f905e49ebbdd2ba8beff93af0476d81bba) | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.2/with-post-step/HARDENING.md) |
 | v9.3.3 | [`v9.3.3`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.3.3) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.3.3/with-post-step/HARDENING.md) |
 | v9.4.0 | [`v9.4.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.4.0) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.4.0/with-post-step/HARDENING.md) |
 | v9.4.1 | [`v9.4.1`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.4.1) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.4.1/with-post-step/HARDENING.md) |
-| v9.5.0 | [`v9.5.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.5.0) | [`2a0ab37`](https://github.com/pyTooling/Actions/commit/2a0ab37e97feeb06d545da58111dfbaf54e2ea13) | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.5.0/with-post-step/HARDENING.md) |
+| v9.5.0 | [`v9.5.0`](https://github.com/chainguard-actions/pyTooling-Actions/tree/v9.5.0) | — | [`with-post-step`](https://github.com/chainguard-actions/pyTooling-Actions/blob/v9.5.0/with-post-step/HARDENING.md) |
 
 ## Privacy
 
