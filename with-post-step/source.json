@@ -1,0 +1,12 @@
+{
+  "owner": "pyTooling",
+  "repo": "Actions",
+  "version": "v9.6.0",
+  "path": "with-post-step",
+  "commit_sha": "3ccec281280198fe828106a184c4bc08600c2e10",
+  "url": "https://github.com/pyTooling/Actions",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2"
+}
